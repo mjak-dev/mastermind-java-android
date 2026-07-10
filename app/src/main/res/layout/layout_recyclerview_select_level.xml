@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="80dp"
+    android:layout_height="125dp"
+    android:elevation="15dp">
+
+    <View
+        android:id="@+id/layoutRecyclerviewSelectLevel_vLeftStar"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_below="@+id/layoutRecyclerviewSelectLevel_vTopStar"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="7dp"
+        android:layout_marginTop="-7dp"
+        android:background="@drawable/ic_star_simple"
+        android:backgroundTint="@android:color/darker_gray"/>
+    <View
+        android:id="@+id/layoutRecyclerviewSelectLevel_vTopStar"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:background="@drawable/ic_star_simple"
+        android:backgroundTint="@color/colorPrimary"/>
+    <View
+        android:id="@+id/layoutRecyclerviewSelectLevel_vRightStar"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_below="@+id/layoutRecyclerviewSelectLevel_vTopStar"
+        android:layout_alignParentRight="true"
+        android:layout_marginTop="-7dp"
+        android:layout_marginRight="8dp"
+        android:background="@drawable/ic_star_simple"
+        android:backgroundTint="@android:color/holo_purple"/>
+
+    <FrameLayout
+        android:id="@+id/layoutRecyclerviewSelectLevel_relativeLayout"
+        android:layout_width="75dp"
+        android:layout_height="75dp"
+        android:layout_below="@+id/layoutRecyclerviewSelectLevel_vRightStar"
+        android:layout_marginTop="5dp"
+        android:background="@drawable/ic_select_level_red">
+        
+        <TextView
+            android:id="@+id/layoutRecyclerviewSelectLevel_tvLevelValue"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text="101"
+            android:textSize="20dp"
+            android:textStyle="bold|italic"
+            android:textColor="@android:color/white"
+            android:gravity="center"
+            android:visibility="gone"/>
+
+        <ImageView
+            android:id="@+id/layoutRecyclerviewSelectLevel_lockIcon"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="16dp"
+            android:scaleType="fitXY"
+            android:src="@drawable/ic_lock"
+            android:visibility="visible" />
+        
+        
+    </FrameLayout>
+
+
+</RelativeLayout>

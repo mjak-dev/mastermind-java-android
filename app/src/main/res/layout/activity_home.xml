@@ -1,0 +1,329 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Activity_Home"
+    android:id="@+id/activityHome_frameLayout">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#FBFBFB"
+        android:id="@+id/activityHome_parentLayout">
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/ha_guideline_horizontal_09"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_percent="0.09"/>
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/ha_guideline_horizontal_14"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_percent="0.14"/>
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/ha_guideline_vertical_5"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent="0.05"/>
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/ha_guideline_vertical_95"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent="0.95"/>
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/ha_guideline_horizontal_45"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_percent="0.45"/>
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/ha_guideline_horizontal_53"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_percent="0.53"/>
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/ha_guideline_horizontal_57"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_percent="0.57"/>
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/ha_guideline_horizontal_65"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_percent="0.65"/>
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/ha_guideline_horizontal_69"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_percent="0.69"/>
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/ha_guideline_horizontal_77"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_percent="0.77"/>
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/ha_guideline_horizontal_81"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_percent="0.81"/>
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/ha_guideline_horizontal_89"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_percent="0.89"/>
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/ha_guideline_horizontal_93"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_percent="0.93"/>
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/ha_guideline_horizontal_95"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_percent="0.95"/>
+
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="@+id/ha_guideline_horizontal_14"
+            android:id="@+id/activityHome_clToolbar">
+
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@+id/hat_guideline_horizontal_45"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:orientation="horizontal"
+                app:layout_constraintGuide_percent="0.45"/>
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@+id/hat_guideline_horizontal_46"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:orientation="horizontal"
+                app:layout_constraintGuide_percent="0.46"/>
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@+id/hat_guideline_vertical_5"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:orientation="vertical"
+                app:layout_constraintGuide_percent="0.05"/>
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@+id/hat_guideline_vertical_17"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:orientation="vertical"
+                app:layout_constraintGuide_percent="0.17"/>
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@+id/hat_guideline_vertical_83"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:orientation="vertical"
+                app:layout_constraintGuide_percent="0.83"/>
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@+id/hat_guideline_vertical_27"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:orientation="vertical"
+                app:layout_constraintGuide_percent="0.27"/>
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@+id/hat_guideline_vertical_40"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:orientation="vertical"
+                app:layout_constraintGuide_percent="0.40"/>
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@+id/hat_guideline_vertical_60"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:orientation="vertical"
+                app:layout_constraintGuide_percent="0.60"/>
+
+
+            <View
+                android:id="@+id/activityHome_viewTop"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="@+id/hat_guideline_horizontal_46"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                android:background="#4791F2"/>
+            <TextView
+                android:id="@+id/homeActivity_tvAppName"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:textColor="#ffffff"
+                android:text="@string/app_name"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="10dp"
+                android:gravity="center"
+                android:textAppearance="?android:attr/textAppearanceLarge"
+                android:textStyle="bold"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="@+id/hat_guideline_horizontal_46"
+                app:layout_constraintLeft_toLeftOf="@+id/hat_guideline_vertical_17"
+                app:layout_constraintRight_toRightOf="@+id/hat_guideline_vertical_83"/>
+
+            <View
+                android:id="@+id/activityHome_viewBottomLeft"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                app:layout_constraintTop_toTopOf="@+id/hat_guideline_horizontal_45"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="@id/hat_guideline_vertical_40"
+                android:background="@drawable/ic_triangle_left"/>
+            <View
+                android:id="@+id/activityHome_viewBottomRight"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                app:layout_constraintTop_toTopOf="@+id/hat_guideline_horizontal_45"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toLeftOf="@id/hat_guideline_vertical_60"
+                app:layout_constraintRight_toRightOf="parent"
+                android:background="@drawable/ic_triangle_right"/>
+
+            <Button
+                android:id="@+id/activityHome_btnStar_rate"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:background="@drawable/ic_star_complete"
+                android:layout_marginLeft="5dp"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="@+id/hat_guideline_horizontal_46"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="@+id/hat_guideline_vertical_17"/>
+            <TextView
+                android:id="@+id/activityHome_tvRateValue"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="120"
+                android:textSize="18dp"
+                android:gravity="center"
+                android:textColor="#F1E477"
+                android:textStyle="bold"
+                app:layout_constraintTop_toTopOf="@+id/hat_guideline_horizontal_46"
+                app:layout_constraintLeft_toLeftOf="@+id/activityHome_btnStar_rate"
+                app:layout_constraintRight_toRightOf="@+id/activityHome_btnStar_rate"
+                app:layout_constraintStart_toStartOf="@+id/activityHome_btnStar_rate"
+                app:layout_constraintEnd_toEndOf="@+id/activityHome_btnStar_rate"/>
+
+            <Button
+                android:id="@+id/activityHome_btnGetHelp"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:background="@drawable/ic_help_outline"
+                android:layout_marginRight="2dp"
+                android:layout_margin="5sp"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="@+id/hat_guideline_horizontal_46"
+                app:layout_constraintLeft_toLeftOf="@+id/hat_guideline_vertical_83"
+                app:layout_constraintRight_toRightOf="parent"/>
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_app"
+            app:layout_constraintTop_toTopOf="@+id/ha_guideline_horizontal_09"
+            app:layout_constraintBottom_toBottomOf="@+id/ha_guideline_horizontal_45"
+            app:layout_constraintLeft_toLeftOf="@+id/ha_guideline_vertical_5"
+            app:layout_constraintStart_toStartOf="@id/ha_guideline_vertical_5"
+            app:layout_constraintRight_toRightOf="@id/ha_guideline_vertical_95"
+            app:layout_constraintEnd_toEndOf="@id/ha_guideline_vertical_95"
+            android:layout_marginBottom="25dp"
+            android:layout_marginLeft="25dp"
+            android:layout_marginRight="25dp"
+            android:layout_marginStart="25dp"
+            android:layout_marginEnd="25dp"/>
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/activityHome_cardViewStartGame"
+            style="@style/cardView_style"
+            app:layout_constraintTop_toTopOf="@+id/ha_guideline_horizontal_45"
+            app:layout_constraintBottom_toBottomOf="@+id/ha_guideline_horizontal_53"
+            app:layout_constraintLeft_toLeftOf="@+id/ha_guideline_vertical_5"
+            app:layout_constraintRight_toRightOf="@+id/ha_guideline_vertical_95">
+
+            <Button
+                android:id="@+id/activityHome_btnStartGame"
+                style="@style/topButton_style"
+                android:text="@string/start_Game"/>
+
+
+        </androidx.cardview.widget.CardView>
+        <androidx.cardview.widget.CardView
+            android:id="@+id/activityHome_cardViewContinueGame"
+            style="@style/cardView_style"
+            app:layout_constraintTop_toTopOf="@+id/ha_guideline_horizontal_57"
+            app:layout_constraintBottom_toBottomOf="@+id/ha_guideline_horizontal_65"
+            app:layout_constraintLeft_toLeftOf="@+id/ha_guideline_vertical_5"
+            app:layout_constraintRight_toRightOf="@+id/ha_guideline_vertical_95">
+
+            <Button
+                android:id="@+id/activityHome_btnContinueGame"
+                style="@style/button_style"
+                android:text="@string/continue_Game"/>
+
+        </androidx.cardview.widget.CardView>
+        <androidx.cardview.widget.CardView
+            android:id="@+id/activityHome_cardViewSelectLevel"
+            style="@style/cardView_style"
+            app:layout_constraintTop_toTopOf="@+id/ha_guideline_horizontal_69"
+            app:layout_constraintBottom_toBottomOf="@+id/ha_guideline_horizontal_77"
+            app:layout_constraintLeft_toLeftOf="@+id/ha_guideline_vertical_5"
+            app:layout_constraintRight_toRightOf="@+id/ha_guideline_vertical_95">
+
+            <Button
+                android:id="@+id/activityHome_btnSelectLevel"
+                style="@style/button_style"
+                android:text="@string/Select_level"/>
+
+        </androidx.cardview.widget.CardView>
+        <androidx.cardview.widget.CardView
+            android:id="@+id/activityHome_cardViewGetFreeRate"
+            style="@style/cardView_style"
+            app:layout_constraintTop_toTopOf="@+id/ha_guideline_horizontal_81"
+            app:layout_constraintBottom_toBottomOf="@+id/ha_guideline_horizontal_89"
+            app:layout_constraintLeft_toLeftOf="@+id/ha_guideline_vertical_5"
+            app:layout_constraintRight_toRightOf="@+id/ha_guideline_vertical_95">
+
+            <Button
+                android:id="@+id/activityHome_btnGetFreeRate"
+                style="@style/button_style"
+                android:text="@string/get_free_rate"/>
+
+        </androidx.cardview.widget.CardView>
+
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+<!--    <androidx.viewpager.widget.ViewPager-->
+<!--        android:id="@+id/activityHome_ViewPager"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="match_parent"/>-->
+
+
+</FrameLayout>

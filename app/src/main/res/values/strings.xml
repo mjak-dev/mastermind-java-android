@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">master mind</string>
+    <string name="start_Game">start Game</string>
+    <string name="continue_Game">Continue Last Game</string>
+    <string name="Select_level">Select Level</string>
+    <string name="get_free_rate">Get Free Rate</string>
+    <string name="get_help">Get Help</string>
+    <string name="exit">Exit</string>
+    <string name="level">Level : </string>
+    <string name="numbers_between">numbers between</string>
+    <string name="from_to_word">and</string>
+    <string name="about_game">about Game</string>
+    <string name="sorry_rate_is_not_enough">sorry your rate is not enough ؛ you can get free rate with click on this button </string>
+    <string name="get">get free rate </string>
+    <string name="select_level">level selection</string>
+    <string name="you_win">you win !!</string>
+    <string name="score">score : </string>
+    <string name="no_game_played">no game played \n please start a game</string>
+    <string name="you_lose">you lose !! </string>
+    <string name="helpMessage">in this game system automatically generate some numbers and you must guess the number,\npay attention: the guesses cannot be increase than 5 second
+        \nafter you guess numbers (all numbers) press ok button to check that did you guss numbers well or numbers that you guess are incorrect
+        \nyou can help from our help to you in bottom.</string>
+    <string name="congratulation">congratulation,</string>
+    <string name="rate_added_to_you">rate added to you 😎🤞</string>
+
+
+
+    <string name="HomePage_getFreeRate__RewardInterstitial">ca-app-pub-1380345348193450/7152504581</string>
+    <string name="rewardWhileUserWin">ca-app-pub-1380345348193450/6765491772</string>
+    <string name="dialog_getFreeRate_reward">ca-app-pub-1380345348193450/2387263069</string>
+    <string name="select_level_interstitial">ca-app-pub-1380345348193450/4849774871</string>
+
+<!--&lt;!&ndash;    tests&ndash;&gt;-->
+<!--    <string name="HomePage_getFreeRate__RewardInterstitial">ca-app-pub-3940256099942544/5354046379</string>-->
+<!--    <string name="rewardWhileUserWin">ca-app-pub-3940256099942544/5224354917</string>-->
+<!--    <string name="dialog_getFreeRate_reward">ca-app-pub-3940256099942544/5224354917</string>-->
+
+    <string name="RewardInterstitial__testAdUnit">ca-app-pub-3940256099942544/5354046379</string>
+    <string name="rewardAdUnit">ca-app-pub-3940256099942544/5224354917</string>
+
+</resources>

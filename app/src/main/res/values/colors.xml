@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#4791F2 </color>
+<!--    <color name="colorPrimaryDark">#4763F2</color>-->
+        <color name="colorPrimaryDark">@color/colorPrimary</color>
+    <color name="colorAccent">#FE712A</color>
+    <color name="layout_background">#ecf0f1</color>
+    <color name="yellow">#FFEB3B</color>
+
+    <color name="text_1">#4791F2</color>
+    <color name="text_2">#28C32F</color>
+    <color name="text_3">#FFFF0000</color>
+
+
+</resources>

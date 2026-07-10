@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">فکر بکر</string>
+    <string name="start_Game">شروع بازی</string>
+    <string name="continue_Game">ادامه دادن آخرین بازی </string>
+    <string name="Select_level">انتخاب مرحله</string>
+    <string name="get_free_rate">دریافت امتیاز رایگان</string>
+    <string name="get_help">به کمک نیاز دارم</string>
+    <string name="exit">خروج</string>
+    <string name="level">مرحله : </string>
+    <string name="numbers_between">اعداد بین</string>
+    <string name="from_to_word">تا</string>
+    <string name="about_game">ذاهنمای بازی</string>
+    <string name="sorry_rate_is_not_enough">متاسفیم امتیاز شما برای استفاده از این کمک کافی نمیباشد . شما میتوانید برای دریافت امتیاز رایگان روی دیکه زیر کلیک کنید </string>
+    <string name="get">دریافت امتیاز رایگان </string>
+    <string name="select_level">انتخاب مرحله</string>
+    <string name="you_win">تبریک میگم شما برنده شدید !</string>
+    <string name="score">امتیاز : </string>
+    <string name="no_game_played">بازی شروع نشده است \n لطفا ابتدا یک بازی را شروع منید</string>
+    <string name="you_lose">شما باختید !</string>
+    <string name="helpMessage">
+        در این بازی، سیستم به صورت خودکار یکسری عدد تولید میکند و شما باید اعداد را حدس بزنید.
+        \nلطفا توجه کنید : تعداد حدس های شما نمیتواند بیشتر از 5 تا باشد \n
+        بعد از اینکه شما اعداد را حدس زدید (همه اعداد را) دکمه ok رو بزنید که بررسی شود اعدادی که شما حدس زدید درست حدس زده شدند یا خیر \n
+        شما میتوانید در بازی از ما کمک بگیرید. (با دکمه های مربوطه در بازی)
+    </string>
+    <string name="congratulation">تبریک میگم،</string>
+    <string name="rate_added_to_you">امتیاز به شما اضافه شد  😎🤞</string>
+
+</resources>
